@@ -28,6 +28,7 @@ is locked read-only.
 ## Known gaps
 - Some bills that OpenStates stopped returning partway through the session are included here, copied from the July 2026 archive ([govbot-history/nh-legislation](https://github.com/govbot-history/nh-legislation)). Each one stops where OpenStates dropped it: anything that happened to it later is missing.
 - Govbot's scrapes did not collect this session between 2026-02-04 and 2026-06-28 (it adjourned on 2026-06-30): actions from those days carry a later `first_seen`, and a step that changed again before the next scrape is missing.
+- Changes after 2026-11-29 come from one catch-up scrape on 2026-12-08 (214 actions in 151 bills; see PROVENANCE.md). Roll-call breakdowns differ between sources (absent/excused vs other); the archive's are kept. Some actions carry a date a day later than the one in their text (e.g. CACR 22); the archive's dates are kept. 94 bills keep their earlier metadata (sponsor names, one re-dated action or a source link differ), so their `metadata.json` doesn't list the newest actions; `action_logs.jsonl` does.
 
 ## Licence
 Data: CC BY 4.0. Credit "Govbot (Chi Hack Night)".
