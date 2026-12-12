@@ -82,6 +82,18 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:55:06Z"
       }
+    },
+    {
+      "description": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+      "date": "2026-12-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T05:13:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -127,7 +139,8 @@
     "division_id": "ocd-division/country:us/state:nh"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:06Z",
-    "text_extraction_latest_update": "2026-07-21T19:13:11.410779Z"
+    "logs_latest_update": "2026-12-08T05:13:07Z",
+    "text_extraction_latest_update": "2026-12-12T04:28:59.140858Z",
+    "text_extraction_from_logs_update": "2026-12-08T05:13:07Z"
   }
 }

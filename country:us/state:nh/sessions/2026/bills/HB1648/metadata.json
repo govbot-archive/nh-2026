@@ -167,6 +167,16 @@
       "_processing": {
         "log_file_created": "2026-09-15T09:54:40Z"
       }
+    },
+    {
+      "description": "Interim Study Report: Not Recommended for Future Legislation  10/06/2026 (Vote 13-1;)",
+      "date": "2026-10-22",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T05:13:06Z"
+      }
     }
   ],
   "sponsorships": [
@@ -228,7 +238,8 @@
     "division_id": "ocd-division/country:us/state:nh"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-15T09:54:40Z",
-    "text_extraction_latest_update": "2026-09-15T09:57:46.609190Z"
+    "logs_latest_update": "2026-12-08T05:13:06Z",
+    "text_extraction_latest_update": "2026-12-12T04:28:22.698430Z",
+    "text_extraction_from_logs_update": "2026-12-08T05:13:06Z"
   }
 }

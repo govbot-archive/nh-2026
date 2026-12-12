@@ -87,6 +87,26 @@
       "_processing": {
         "log_file_created": "2026-08-27T15:33:32Z"
       }
+    },
+    {
+      "description": "Executive Session: 10/14/2026 10:00 am GP 229",
+      "date": "2026-10-01",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T05:13:08Z"
+      }
+    },
+    {
+      "description": "Interim Study Report: Not Recommended for Future Legislation  10/16/2026 (Vote 11-0; )",
+      "date": "2026-10-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T05:13:08Z"
+      }
     }
   ],
   "sponsorships": [
@@ -140,7 +160,8 @@
     "division_id": "ocd-division/country:us/state:nh"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-27T15:33:32Z",
-    "text_extraction_latest_update": "2026-08-27T15:34:54.718114Z"
+    "logs_latest_update": "2026-12-08T05:13:08Z",
+    "text_extraction_latest_update": "2026-12-12T04:31:47.793487Z",
+    "text_extraction_from_logs_update": "2026-12-08T05:13:08Z"
   }
 }

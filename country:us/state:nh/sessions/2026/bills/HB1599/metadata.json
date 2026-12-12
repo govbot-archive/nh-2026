@@ -117,6 +117,16 @@
       "_processing": {
         "log_file_created": "2026-09-15T09:54:40Z"
       }
+    },
+    {
+      "description": "Executive Session: 06/15/2026 10:30 am GP 159",
+      "date": "2026-10-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T05:13:07Z"
+      }
     }
   ],
   "sponsorships": [
@@ -194,7 +204,8 @@
     "division_id": "ocd-division/country:us/state:nh"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-15T09:54:40Z",
-    "text_extraction_latest_update": "2026-09-15T09:58:15.814618Z"
+    "logs_latest_update": "2026-12-08T05:13:07Z",
+    "text_extraction_latest_update": "2026-12-12T04:30:03.292181Z",
+    "text_extraction_from_logs_update": "2026-12-08T05:13:07Z"
   }
 }
